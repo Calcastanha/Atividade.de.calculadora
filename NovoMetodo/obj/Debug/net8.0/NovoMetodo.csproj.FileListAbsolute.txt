@@ -1,0 +1,14 @@
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\bin\Debug\net8.0\NovoMetodo.exe
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\bin\Debug\net8.0\NovoMetodo.deps.json
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\bin\Debug\net8.0\NovoMetodo.runtimeconfig.json
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\bin\Debug\net8.0\NovoMetodo.dll
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\bin\Debug\net8.0\NovoMetodo.pdb
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.AssemblyInfoInputs.cache
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.AssemblyInfo.cs
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.csproj.CoreCompileInputs.cache
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.dll
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\refint\NovoMetodo.dll
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.pdb
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\NovoMetodo.genruntimeconfig.cache
+C:\Users\11545.115\Documents\Aula vs 04\NovoMetodo\obj\Debug\net8.0\ref\NovoMetodo.dll
